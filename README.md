@@ -10,4 +10,4 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/stack-narrow.svg"><img src="assets/stack.svg" width="100%" alt="Skills. Backend: Laravel, PHP, Livewire, APIs. Frontend: React, TypeScript. Mobile: React Native, Expo, RevenueCat. AI: AI agents, MCP, LLM integration. Infrastructure: Servers, CI/CD, Security. Team: Team leadership, Sprint planning."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/activity-narrow.svg"><img src="assets/activity.svg" width="100%" alt="GitHub contributions in the last year, by week."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://barisdemirhan.com/github/activity/narrow"><img src="https://barisdemirhan.com/github/activity" width="100%" alt="GitHub contributions in the last year, by week."></picture>

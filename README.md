@@ -1,12 +1,9 @@
-<table width="100%"> 
-  <tr>
-  <td width="100%">
+<a href="https://barisdemirhan.com/en"><picture><source media="(max-width: 600px)" srcset="assets/name-narrow.svg"><img src="assets/name.svg" width="100%" alt="Barış Demirhan. Building web, mobile and AI products since 2013. Founder of Dejuworks."></picture></a>
 
-<br><p align="center">Hi there!<br><br>
-  [![E-Mail](https://img.shields.io/badge/email-reveal-2a8?style=flat-square&logo=gmail&logoColor=white)](https://mailhide.io/e/En6xJ2A5)
-  [![Linkedin](https://img.shields.io/badge/linked-in-369?style=flat-square&logo=linkedin&logoColor=white&color=blue)](https://www.linkedin.com/in/baris-demirhan)
-  [![Twitter](https://img.shields.io/twitter/follow/baris_demirhan?color=%231da1f2&logo=twitter&logoColor=white&label=Twitter&style=flat-square)](https://twitter.com/baris_demirhan)
+<p>
+  <a href="https://mailhide.io/e/En6xJ2A5"><img src="assets/email.svg" height="48" alt="Get in touch by email"></a>
+  <a href="https://barisdemirhan.com/en"><img src="assets/website.svg" height="48" alt="Website"></a>
+  <a href="https://dejuworks.com"><img src="assets/dejuworks.svg" height="48" alt="Dejuworks"></a>
+  <a href="https://www.linkedin.com/in/baris-demirhan"><img src="assets/linkedin.svg" height="48" alt="LinkedIn"></a>
+  <a href="https://x.com/baris_demirhan"><img src="assets/x.svg" height="48" alt="X"></a>
 </p>
-  </td>
-  </tr>
-  </table>
